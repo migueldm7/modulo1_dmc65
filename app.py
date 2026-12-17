@@ -13,3 +13,4 @@ lista = list(range(inicio_lista, fin_lista))
 st.write(lista)
 
 st.sidebar.selectbox("Selecciones un módulo", ["Listas", "Arreglos", "Funciones", "POO"])
+
