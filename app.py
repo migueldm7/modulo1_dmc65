@@ -21,5 +21,5 @@ elif modulo == "Arreglos":
 elif modulo == "Funciones":
   st.write("Se encuentra en el módulo de Funciones")
 
-else 
+else: 
   st.write("Se encuentra en el módulo de POO")
